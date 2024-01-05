@@ -19,4 +19,6 @@ La integración de sistemas de gestión de procesos de negocio (Business Process
 
 * Gestión de Excepciones y Resolución de Problemas: La capacidad de jBPM para manejar excepciones en el flujo de procesos se complementa con la naturaleza adaptable de los scripts AHK. Esta integración permite una respuesta rápida y eficiente ante imprevistos en la automatización de tareas.
 
+![](https://github.com/fahdAghribi/jbpmahk/blob/main/1589948622650.jpeg)
+
 * Dashboard y Analíticas: jBPM ofrece capacidades avanzadas de reporting y analíticas, que se enriquecen con datos detallados de las tareas automatizadas a través de AHK. Esto permite a las organizaciones tener una visión integral del rendimiento y la eficacia de sus procesos automatizados.
