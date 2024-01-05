@@ -1,6 +1,8 @@
 # Integración de jBPM y AutoHotkey: Optimizando la Automatización de Procesos
 ## # Introducción
 
+![](https://github.com/fahdAghribi/jbpmahk/blob/main/Captura%20de%20pantalla%202024-01-05%20a%20las%201.10.07.png)
+
 La integración de sistemas de gestión de procesos de negocio (Business Process Management Systems, BPM) como jBPM con herramientas de automatización de escritorio como AutoHotkey (AHK) ofrece un enfoque innovador para la automatización de procesos empresariales. Esta combinación permite a las organizaciones automatizar tareas complejas de manera más eficiente, proporcionando una solución integral que abarca tanto la planificación de alto nivel como la ejecución de tareas específicas.
 
 ## Ventajas de la Integración
