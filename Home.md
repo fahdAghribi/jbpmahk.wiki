@@ -7,6 +7,8 @@ La integración de sistemas de gestión de procesos de negocio (Business Process
 
 ## Ventajas de la Integración
 
+![](https://github.com/fahdAghribi/jbpmahk/blob/main/Captura%20de%20pantalla%202024-01-05%20a%20las%201.33.44.png)
+
 * Automatización End-to-End: jBPM proporciona un marco robusto para diseñar y ejecutar procesos de negocio, mientras que AHK permite automatizar acciones específicas en el nivel del escritorio. Esta integración facilita un flujo de trabajo continuo desde el nivel macro del proceso hasta las tareas individuales.
 
 * Flexibilidad y Personalización: AHK es conocido por su flexibilidad y capacidad para personalizar scripts de automatización. Al integrarlo con jBPM, las empresas pueden adaptar los procesos de negocio a sus necesidades específicas, incluyendo acciones automatizadas en el escritorio que se ajustan a los requisitos únicos del proceso.
